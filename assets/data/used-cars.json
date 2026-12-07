@@ -1,15 +1,6 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-12-07",
   "cars": [
-    {
-      "title": "Volkswagen Polo LIFE",
-      "year": "2024",
-      "km": "23.420",
-      "fuel": "Βενζίνη",
-      "price": "16.500 €",
-      "image": "https://static.car.gr/58208512_0_n.jpg",
-      "url": "https://vwkilkis.car.gr/cars/view/58208512/"
-    },
     {
       "title": "Volkswagen Polo LIFE",
       "year": "2024",
@@ -18,6 +9,15 @@
       "price": "16.500 €",
       "image": "https://static.car.gr/55602821_a_n.jpg",
       "url": "https://vwkilkis.car.gr/cars/view/55602821/"
+    },
+    {
+      "title": "Volkswagen Polo LIFE",
+      "year": "2024",
+      "km": "23.420",
+      "fuel": "Βενζίνη",
+      "price": "16.500 €",
+      "image": "https://static.car.gr/58208512_0_n.jpg",
+      "url": "https://vwkilkis.car.gr/cars/view/58208512/"
     },
     {
       "title": "Skoda Fabia",

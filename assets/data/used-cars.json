@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-21",
   "cars": [
     {
       "title": "Volkswagen Polo LIFE",
@@ -45,6 +45,15 @@
       "price": "20.900 €",
       "image": "https://static.car.gr/55603112_8_n.jpg",
       "url": "https://vwkilkis.car.gr/cars/view/55603112/"
+    },
+    {
+      "title": "Chery Tiggo 4 premium",
+      "year": "2026",
+      "km": "6.800",
+      "fuel": "Υβριδικό βενζίνη",
+      "price": "24.000 €",
+      "image": "https://static.car.gr/59486396_0_n.jpg",
+      "url": "https://vwkilkis.car.gr/cars/view/59486396/"
     },
     {
       "title": "Chery Tiggo 7 PREMIUM",
